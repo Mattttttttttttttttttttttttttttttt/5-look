@@ -1,0 +1,237 @@
+{
+    "home": "<p>hi i was fed up with how bad the other resources are so</p>\n<br><p>1. <strong>read my notes for each case!!</strong> These are not some abstract algs you \"just have to memorize\", and if you learn them the right way it could pave the way for your further improvement.</p>\n<p>2. The tabs and algs of this sheet are arranged in learning order. You should learn CO first, EO next, and so on. Some cells will have multiple algs listed on different lines.</p>\n<p>3. for questions, find me on discord: <em>@this_is_not_matt</em></p>\n",
+    "CO": {
+        "notes": "The <strong>core idea for all COs</strong> is to make two bars with one or two slices, and then join the two bars together.",
+        "lumps": [
+            {
+                "name": "solved",
+                "notes": "jumpscare",
+                "cases": [
+                    {
+                        "name": "solved",
+                        "hex": "",
+                        "solutions": [
+                            "meow :3"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "adj/adj",
+                "notes": "This is the base case of all COs. Notice it's basically two bars.",
+                "cases": [
+                    {
+                        "name": "adj/adj",
+                        "hex": "",
+                        "solutions": [
+                            "10 -10",
+                            "1,0 / -1,0"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "adj/opp & opp/adj",
+                "notes": "Put the adj on the side, and do a slice, 3 move, slice, so that the two opp corners join together to form a bar. Now that you have two bars, you can join them together.",
+                "cases": [
+                    {
+                        "name": "adj/opp",
+                        "hex": "",
+                        "solutions": [
+                            "10 DD -10",
+                            "1-3 DD' -10",
+                            "1,0 / 0,3 / 0,3 / -1,0",
+                            "1,-3 / 0,-3 / 0,-3 / -1,0"
+                        ]
+                    },
+                    {
+                        "name": "opp/adj",
+                        "hex": "",
+                        "solutions": [
+                            "0-1 UU' 01",
+                            "10 UU' -10",
+                            "40 UU -10",
+                            "0,-1 / -3,0 / -3,0 / 0,1",
+                            "1,0 / -3,0 / -3,0 / -1,0",
+                            "4,0 / 3,0 / 3,0 / -1,0"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "opp/opp",
+                "notes": "If you join any two black corners to make a bar, the other bar will automatically be made.",
+                "cases": [
+                    {
+                        "name": "opp/opp",
+                        "hex": "",
+                        "solutions": [
+                            "10 e' -10",
+                            "-23 e -10",
+                            "1,0 / -3,-3 / -1,0",
+                            "-2,3 / 3,3 / -1,0"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "squanflip",
+                "notes": "Try to do 6,6 as smooth as possible.",
+                "cases": [
+                    {
+                        "name": "squanflip",
+                        "hex": "",
+                        "solutions": [
+                            "go do the EO and cancel into /6,6/"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "1c/1c",
+                "notes": "These two cases are actually the same if you look closely. The black corners in the top images are white in the bottom one, and vice versa. So, they basically share the same alg, except one of them has to cancel into squanflip at the end.",
+                "cases": [
+                    {
+                        "name": "1c/1c (a)",
+                        "hex": "",
+                        "solutions": [
+                            "10 U2D' -10",
+                            "-2-3 U2D -10",
+                            "1,0 / 6,-3 / -1,0",
+                            "-2,-3 / 6,3 / -1,0"
+                        ]
+                    },
+                    {
+                        "name": "1c/1c (b)",
+                        "hex": "",
+                        "solutions": [
+                            "10 D -10",
+                            "43 U' -10",
+                            "1,0 / 0,3 / -1,0",
+                            "4,3 / -3,0 / -1,0"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "EO": {
+        "notes": "All EOs are built on the <strong>M2 trigger</strong>. Learn line/line first — it's the foundation for everything else.",
+        "lumps": [
+            {
+                "name": "line/line",
+                "notes": "The alg for this is more like a trigger, called an M2, because it swaps the exact same pieces as an M2 on a 3x3. This is the basis of all EOs.",
+                "cases": [
+                    {
+                        "name": "line/line",
+                        "hex": "",
+                        "solutions": [
+                            "10 M' 01",
+                            "1,0 / -1,-1 / -1,0"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "4e/4e",
+                "notes": "You can see 4e/4e as two line/line, and solve them separately.",
+                "cases": [
+                    {
+                        "name": "4e/4e",
+                        "hex": "",
+                        "solutions": [
+                            "10 M' m' M' 01",
+                            "1,0 / -1,-1 / -2,-2 / -1,-1 / 0,1"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "1e/1e",
+                "notes": "This is the basis for both L/line and 3e/3e. Notice that the alg is basically: do /U/U/ (the \"setup\"), M2, and undo the setup.",
+                "cases": [
+                    {
+                        "name": "1e/1e",
+                        "hex": "",
+                        "solutions": [
+                            "10 UU M' u' U' -10",
+                            "1,0 / 3,0 / 3,0 / -1,-1 / -2,1 / -3,0 / -1,0"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "L/line",
+                "notes": "Start doing 1e/1e, and then instead of U' as your last move, cancel that into -1,-1 (turn it into an F'). Essentially 1e/1e // M2.",
+                "cases": [
+                    {
+                        "name": "L/line",
+                        "hex": "",
+                        "solutions": [
+                            "10 UU M' u' F' -10",
+                            "1,0 / 3,0 / 3,0 / -1,-1 / -2,1 / -4,-1 / 0,1"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "3e/3e",
+                "notes": "Start doing 1e/1e, and after the -1,-1, just don't change the alignment back to top misalign, and do U' U'.",
+                "cases": [
+                    {
+                        "name": "3e/3e",
+                        "hex": "",
+                        "solutions": [
+                            "10 UU M' UU' 01",
+                            "1,0 / 3,0 / 3,0 / -1,-1 / -3,0 / -3,0 / 0,1"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "L/L",
+                "notes": "We do a back AdjAdj and cancel into M2.",
+                "cases": [
+                    {
+                        "name": "L/L",
+                        "hex": "",
+                        "solutions": [
+                            "10 u M F' -10",
+                            "43 F' M U -10",
+                            "1,0 / 2,-1 / 1,1 / -4,-1 / -1,0",
+                            "4,3 / -4,-1 / 1,1 / 3,0 / -1,0"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "line/L",
+                "notes": "Basically U', U, change alignment, U', U.",
+                "cases": [
+                    {
+                        "name": "line/L",
+                        "hex": "",
+                        "solutions": [
+                            "10 W' M' W' 01",
+                            "10 W' M' w' 01",
+                            "1,0 / -3,0 / 3,0 / -1,-1 / -3,0 / 3,0 / -1,0",
+                            "1,0 / -3,0 / 3,0 / -1,-1 / -2,1 / 2,-1 / -1,0"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "CP": {
+        "notes": "Corner permutation. <em>Fill in notes here.</em>",
+        "lumps": []
+    },
+    "EP": {
+        "notes": "Edge permutation. <em>Fill in notes here.</em>",
+        "lumps": []
+    },
+    "CS": {
+        "notes": "Cubeshape. <em>Fill in notes here.</em>",
+        "lumps": []
+    }
+}
